@@ -7,7 +7,7 @@ body{
     margin: auto;
     max-width: 450px;
     height: 100vh;
-    background: linear-gradient(
+    background: #eee /*linear-gradient(
         135deg,
         rgb(225, 255, 255),
         rgb(200, 255, 255),
@@ -22,7 +22,7 @@ body{
         rgb(175, 255, 255),
         rgb(200, 255, 255),
         rgb(225, 255, 255)
-    );
+    ); */
 }
 
 .container h1{
@@ -45,8 +45,8 @@ body{
     gap: 5px;
     grid-template-columns: repeat(3, 80px);
     grid-template-rows: repeat(3, 80px);
-    background: linear-gradient(135deg, #00c3ff, #f200ff);
-    box-shadow: 0 0 20px #00f5ff, 0 0 30px #ff00e6;
+    background: linear-gradient(135deg, #7ef4ff, #f373ff);
+    box-shadow: 0 0 20px #62f2ff, 0 0 30px #e84cf7;
     border-radius: 15px;
 }
 
@@ -95,4 +95,5 @@ body{
    border-radius: 19px;
    border: none;
    cursor: pointer;
+   background: linear-gradient( 145deg, rgb(181, 217, 255), rgb(128, 189, 255), rgb(50, 148, 252), rgb(60, 153, 252), rgb(125, 188, 255) );
 }

@@ -1,11 +1,15 @@
 const cells = document.querySelectorAll('.cell');
 const resetBtn = document.getElementById('resetBtn');
 const playerText = document.getElementById('player');
+const playerXcount = document.getElementById('playerx');
+const playerOcount = document.getElementById('playero');
 
 const winningPairs = [ [1,2,3], [4,5,6], [7,8,9], [1,4,7], [2,5,8], [3,6,9], [1,5,9], [3,5,7]];
 
 let playerX = [];
 let playerO = [];
+let countx = 0;
+let counto = 0;
 let currentPlayer = 'X';
 let isGameActive = true;
 
@@ -29,6 +33,9 @@ function checkResults() {
     console.log(winnerPair)
     if(winnerPair){
         playerText.textContent = `${currentPlayer} player Win!`;
+        currentPlayer === 'X' ? countx++ : counto++ ;
+        playerXcount.textContent = `Player X: ${countx}`
+        playerOcount.textContent = `Player O: ${counto}`
         isGameActive = false;
         winnerPair.forEach(index => {console.log(index);cells[index-1].classList.add('win')}) ;
         return;
